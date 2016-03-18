@@ -1,0 +1,3 @@
+- apply JaCoCo
+- add Mockito sample codes
+- add more Robolectric sample codes
